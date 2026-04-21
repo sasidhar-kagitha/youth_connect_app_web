@@ -1,0 +1,78 @@
+.header-bg-container{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    justify-content: space-between;
+}
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo{
+    height: 60px;
+    width: 60px;
+    object-fit: cover;
+}
+
+.logo-title{
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.notification-icon{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.search-icon-sm{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    display: none;
+}
+.search-bar{
+    width: 400px;
+    position:relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.search-input{
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+    padding: 10px;
+}
+
+.search-button{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;  
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%); 
+    
+}
+
+.header-icons-container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+@media(max-width:600px){
+    .search-bar{
+        display: none;
+    }
+    .search-icon-sm{
+        display: block;
+    }
+}

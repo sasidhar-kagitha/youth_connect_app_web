@@ -1,0 +1,131 @@
+.form-bg-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+    width: 100%;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-label {
+    font-family: sans-serif;
+    font-size: 16px;
+    color: #161515;
+    font-weight: bold;
+}
+
+.input-field-container {
+    width: 100%;
+    position: relative;
+}
+
+.input-field {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    padding-left: 3rem;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #4c4ccf;
+    box-shadow: 0 0 5px rgba(76, 76, 207, 0.5);
+}
+
+.input-field-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 25px;
+    height: 25px;
+    fill: #888;
+    cursor: pointer;
+}
+
+.name-bg-container {
+    display: flex;
+    gap: 1rem;
+}
+    
+.name-input-field-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 25px;
+    height: 25px;
+    fill: #888;
+    cursor: pointer;
+}
+
+.name-input-field {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+.name-input-field:focus{
+    outline: none;
+    border-color: #4c4ccf;
+    box-shadow: 0 0 5px rgba(76, 76, 207, 0.5);
+}
+.name-input-container{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.signup-button{
+    width: 100%;
+    padding: 1rem;
+    background-color: #4c4ccf;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-container{
+    text-align: center;
+    margin-top: 1rem;
+}
+.login-text{
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #020202;
+}
+.login-link{
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #4c4ccf;
+    text-decoration: none; 
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input.ng-invalid.ng-touched{
+    border: solid 2px #c91d1d;
+}
+
+.error-message{
+    color: #c91d1d;
+    font-size: 16px;
+    font-family: sans-serif;
+    position: absolute;
+    bottom: -22px;
+    left: 0;
+}
+.signup-button-disabled{
+    background-color: #a9a9a9;
+    cursor: not-allowed;
+}

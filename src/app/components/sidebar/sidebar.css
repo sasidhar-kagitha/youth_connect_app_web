@@ -1,0 +1,110 @@
+.sidebar-bg-container{
+    height: 100%;
+    width:350px;
+    background-color: #ffffffff;
+    border-radius: 10px;
+    border-right: 1px solid #ccc;
+}
+
+.sidebar-items-container{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style-type: none;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.sidebar-item-container{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    gap: 10px;
+    cursor: pointer;
+    padding: 8px 30px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.sidebar-item-container:hover{
+    background-color: #f0f0f0;
+}
+
+.sidebar-item-container-title{
+    font-size: 18px;
+    padding: 6px;
+    color: #0c0c0c;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar-item-icon{
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+}
+
+.active {
+    background-color: #aabef3;
+    color: #ffffffff !important;
+}
+
+.active .sidebar-item-icon {
+    fill: rgb(55, 10, 219);
+}
+.active .sidebar-item-container-title {
+    color: rgb(56, 21, 151) !important;
+}
+
+.sidebar-setting-bg-container{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 10px;
+}
+
+.sidebar-settings-title{
+    font-size: 24px;
+    padding: 6px;
+    color: #292828;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar-setting-container{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.sidebar-setting-container:hover{
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.sidebar-setting-icon{
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    padding: 10px;
+    background-color: #eeebeb;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media(max-width:1210px) {
+
+    .sidebar-bg-container{
+        width: 240px;
+    }
+    
+}

@@ -1,0 +1,118 @@
+<form class="form-bg-container" [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+    <div class="name-bg-container">
+        <div class="name-input-container">
+            <label for="firstname" class="input-label">Firstname</label>
+            <div class="input-field-container">
+                <input type="text" id="firstname" name="firstname" class="name-input-field"
+                    placeholder="Enter your firstname" formControlName="firstName" />
+                <p class="error-message"
+                    *ngIf="signupForm.get('firstName')?.invalid && signupForm.get('firstName')?.touched">
+                    Firstname is required
+                </p>
+            </div>
+        </div>
+        <div class="name-input-container">
+            <label for="lastname" class="input-label">Lastname</label>
+            <div class="input-field-container">
+                <input type="text" id="lastname" name="lastname" class="name-input-field"
+                    placeholder="Enter your lastname" formControlName="lastName" />
+                <p class="error-message"
+                    *ngIf="signupForm.get('lastName')?.invalid && signupForm.get('lastName')?.touched">
+                    Lastname is required
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="input-container">
+        <label for="username" class="input-label">Username</label>
+        <div class="input-field-container">
+            <input type="text" id="username" name="username" class="input-field" placeholder="Enter your username"
+                formControlName="userName" />
+            <div class="input-field-icon">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z" />
+                </svg>
+            </div>
+            <p *ngIf="signupForm.get('userName')?.invalid && signupForm.get('userName')?.touched" class="error-message">
+                username required</p>
+        </div>
+    </div>
+
+    <div class="name-bg-container">
+        <div class="name-input-container">
+            <label for="password" class="input-label">Password</label>
+            <div class="input-field-container">
+                <input type="password" id="password" name="password" class="name-input-field"
+                    placeholder="Enter your password" formControlName="password" />
+                <p *ngIf="signupForm.get('password')?.invalid && signupForm.get('password')?.touched"
+                    class="error-message">Password is required</p>
+            </div>
+        </div>
+        <div class="name-input-container">
+            <label for="confirm-password" class="input-label">Confirm Password</label>
+            <div class="input-field-container">
+                <input type="password" id="confirm-password" name="confirm-password" class="name-input-field"
+                    placeholder="Enter your confirm password" formControlName="confirmPassword" />
+                <p *ngIf="signupForm.get('confirmPassword')?.errors?.['required'] 
+                        && signupForm.get('confirmPassword')?.touched" class="error-message">
+                    Confirm Password is required
+                </p>
+                <p *ngIf="!signupForm.get('confirmPassword')?.errors?.['required'] 
+                         && signupForm.errors?.['passwordMismatch'] 
+                        && signupForm.get('confirmPassword')?.touched" class="error-message">
+                    Passwords do not match
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="input-container">
+        <label for="email" class="input-label">Email</label>
+        <div class="input-field-container">
+            <input type="email" id="email" name="email" class="input-field" placeholder="Enter your email"
+                formControlName="email" />
+            <div class="input-field-icon">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z" />
+                </svg>
+            </div>
+            <p *ngIf="signupForm.get('email')?.invalid && signupForm.get('email')?.touched && !signupForm.get('email')?.errors?.['email']"
+                class="error-message">email required</p>
+            <p *ngIf="signupForm.get('email')?.invalid && signupForm.get('email')?.touched && signupForm.get('email')?.errors?.['email']"
+                class="error-message">invalid email format</p>
+        </div>
+    </div>
+
+    <div class="name-bg-container">
+        <div class="name-input-container">
+            <label for="dob" class="input-label">Date of Birth</label>
+            <div class="input-field-container">
+                <input type="date" id="dob" name="dob" class="name-input-field" placeholder="Enter your date of birth"
+                    formControlName="dob" />
+                <p class="error-message" *ngIf="signupForm.get('dob')?.invalid && signupForm.get('dob')?.touched">
+                    Date of Birth is required
+                </p>
+            </div>
+        </div>
+        <div class="name-input-container">
+            <label for="mobile" class="input-label">Mobile</label>
+            <div class="input-field-container">
+                <input type="text" id="mobile" name="mobile" class="name-input-field"
+                    placeholder="Enter your mobile number" formControlName="mobile" />
+                <p class="error-message" *ngIf="signupForm.get('mobile')?.invalid && signupForm.get('mobile')?.touched">
+                    Mobile number is required
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <button type="submit" class="signup-button" [ngClass]="{'signup-button-disabled': signupForm.invalid}"
+        [disabled]="signupForm.invalid">SignUp</button>
+    <div class="login-container">
+        <p class="login-text">Already have an account? <a routerLink="/login" class="login-link">Login</a></p>
+    </div>
+
+</form>

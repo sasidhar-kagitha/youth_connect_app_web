@@ -1,0 +1,24 @@
+<div class="post-create-bg-container">
+    <div class="post-create-container">
+        <img [src]="account.profilePic" alt="profile-pic" class="post-create-profile-pic">
+        <input (click)="onPostCreate()" type="text" placeholder="What's on your mind, {{account.name}}?"
+            class="post-create-input">
+    </div>
+    <div class="label-bg-container">
+        <div class="label-item-container">
+            <p>Add Photos</p>
+        </div>
+        <div class="label-item-container">
+            <p>Tag Friends</p>
+        </div>
+        <div class="label-item-container">
+            <p>Create Post</p>
+        </div>
+    </div>
+</div>
+@if(isModalOpen){
+<div class="back-drop" (click)="onModalClose()"></div>
+<dialog [open]="isModalOpen" class="dialog-box">
+    <p>Post created successfully!</p>
+    <button (click)="onModalClose()">Close</button>
+</dialog>}
